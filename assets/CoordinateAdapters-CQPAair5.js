@@ -1,0 +1,1 @@
+import{C as r,c as i,a}from"./custom-shaders-BGBXr2Lz.js";const s=t=>r.fromDegrees(t.longitude,t.latitude,t.altitude),g=t=>{const e=i.fromCartesian(t);return{latitude:a.toDegrees(e.latitude),longitude:a.toDegrees(e.longitude),altitude:e.height}};export{s as c,g};
